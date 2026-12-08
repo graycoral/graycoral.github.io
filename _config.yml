@@ -57,8 +57,6 @@ navigation:
     url: "/_posts/C++Template(2019.10)"
 
 # Build settings
-theme: plainwhite
-
 remote_theme: thelehhman/plainwhite-jekyll
 
 gems: ['jekyll-plantuml', 'jekyll-seo-tag']
