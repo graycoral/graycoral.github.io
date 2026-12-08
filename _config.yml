@@ -1,8 +1,7 @@
 title: Graycoral Blog
-author: Youngho Kim
-email: graycoral.kim@gmail.com
+author: Graycoral
 description: > # this means to ignore newlines until "show_exerpts:"
-  Youngho's Study and Work Pages
+  Software engineering notes
 show_excerpts: true # set to true to show excerpts on the homepage
 
 readme_index:
@@ -13,21 +12,16 @@ readme_index:
 sass:
   sass_dir: _sass
 plainwhite:
-  name: Kim, Youngho
+  name: Graycoral
   tagline: SW Engineer
   date_format: "%b %-d, %Y"
   sitemap: true # set to true to generate sitemap.xml content
   disqus_shortname: games
   search: true # set to true to enable searchbar
   dark_mode: true # set to true to add dark mode toggle
-  portfolio_image: "assets/YounghoKim.jpg" # the path from the base directory of the site to the image to display (no / at the start)
 
   # generate social links in footer
   social_links:
-    twitter: graycoral
-    github:  graycoral
-    linkedIn: in/graycoral
-    instagram: graycoral
     rss: rss
     # dribbble: jekyll
     # facebook: jekyll
